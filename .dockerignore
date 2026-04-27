@@ -1,0 +1,8 @@
+# Ignore NetBeans project metadata
+nbproject/
+dist/
+test/
+
+# Git
+.git/
+.gitignore

@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd">
+    <display-name>Classroom Reservation System</display-name>
+
+    <!-- User Servlets -->
+    <servlet>
+        <servlet-name>RegisterServlet</servlet-name>
+        <servlet-class>User.RegisterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RegisterServlet</servlet-name>
+        <url-pattern>/register</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>User.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>BookingListServlet</servlet-name>
+        <servlet-class>User.BookingListServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>BookingListServlet</servlet-name>
+        <url-pattern>/bookingList</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CreateBookingServlet</servlet-name>
+        <servlet-class>User.CreateBookingServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CreateBookingServlet</servlet-name>
+        <url-pattern>/createBooking</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UserRoomListServlet</servlet-name>
+        <servlet-class>User.RoomListServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UserRoomListServlet</servlet-name>
+        <url-pattern>/userRoomList</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>NewBookingServlet</servlet-name>
+        <servlet-class>User.CreateBookingServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>NewBookingServlet</servlet-name>
+        <url-pattern>/newBooking</url-pattern>
+    </servlet-mapping>
+
+    <!-- Staff Servlets -->
+    <servlet>
+        <servlet-name>StaffRegisterServlet</servlet-name>
+        <servlet-class>Staff.StaffRegisterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StaffRegisterServlet</servlet-name>
+        <url-pattern>/staffRegister</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>StaffLoginServlet</servlet-name>
+        <servlet-class>Staff.StaffLoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StaffLoginServlet</servlet-name>
+        <url-pattern>/staffLogin</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ManageBookingsServlet</servlet-name>
+        <servlet-class>Staff.ManageBookingsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ManageBookingsServlet</servlet-name>
+        <url-pattern>/manageBookings</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ManageRoomsServlet</servlet-name>
+        <servlet-class>Staff.ManageRoomsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ManageRoomsServlet</servlet-name>
+        <url-pattern>/manageRooms</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CreateRoomServlet</servlet-name>
+        <servlet-class>Staff.CreateRoomServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CreateRoomServlet</servlet-name>
+        <url-pattern>/createRoom</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateRoomServlet</servlet-name>
+        <servlet-class>Staff.UpdateRoomServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateRoomServlet</servlet-name>
+        <url-pattern>/updateRoom</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>DeleteRoomServlet</servlet-name>
+        <servlet-class>Staff.DeleteRoomServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteRoomServlet</servlet-name>
+        <url-pattern>/deleteRoom</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateBookingStatusServlet</servlet-name>
+        <servlet-class>Staff.UpdateBookingStatusServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateBookingStatusServlet</servlet-name>
+        <url-pattern>/updateBookingStatus</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>StaffRoomListServlet</servlet-name>
+        <servlet-class>Staff.RoomListServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StaffRoomListServlet</servlet-name>
+        <url-pattern>/staffRoomList</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ProcessApprovalServlet</servlet-name>
+        <servlet-class>Staff.ProcessApprovalServlet</servlet-class>
+    </servlet>
+    
+    <servlet-mapping>
+        <servlet-name>ProcessApprovalServlet</servlet-name>
+        <url-pattern>/processApproval</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateStaffServlet</servlet-name>
+        <servlet-class>Staff.UpdateStaffServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateStaffServlet</servlet-name>
+        <url-pattern>/updateStaff</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DeleteStaffServlet</servlet-name>
+        <servlet-class>Staff.DeleteStaffServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteStaffServlet</servlet-name>
+        <url-pattern>/deleteStaff</url-pattern>
+    </servlet-mapping>
+
+    <!-- User & Staff Management Servlets -->
+    
+    <servlet>
+        <servlet-name>RegisterUsersServlet</servlet-name>
+        <servlet-class>Staff.RegisterUsersServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RegisterUsersServlet</servlet-name>
+        <url-pattern>/registerUser</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>ManageUsersServlet</servlet-name>
+        <servlet-class>Staff.ManageUsersServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ManageUsersServlet</servlet-name>
+        <url-pattern>/manageUsers</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>EditUserServlet</servlet-name>
+        <servlet-class>Staff.EditUserServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EditUserServlet</servlet-name>
+        <url-pattern>/editUser</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DeleteUserServlet</servlet-name>
+        <servlet-class>Staff.DeleteUserServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteUserServlet</servlet-name>
+        <url-pattern>/deleteUser</url-pattern>
+    </servlet-mapping>
+
+    <!-- Common Servlets -->
+    <servlet>
+        <servlet-name>UpdateProfileServlet</servlet-name>
+        <servlet-class>All.UpdateProfileServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateProfileServlet</servlet-name>
+        <url-pattern>/updateProfile</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DeleteAccountServlet</servlet-name>
+        <servlet-class>All.DeleteAccountServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteAccountServlet</servlet-name>
+        <url-pattern>/deleteAccount</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>BookingCalendarServlet</servlet-name>
+        <servlet-class>User.BookingCalendarServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>BookingCalendarServlet</servlet-name>
+        <url-pattern>/bookingCalendar</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Welcome File -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+</web-app>

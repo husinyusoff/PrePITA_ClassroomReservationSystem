@@ -1,0 +1,747 @@
+
+/*Common CSS*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+.header {
+    background-color: lightseagreen;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: relative;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.logo-title .logo {
+    height: 90px;
+    margin-right: 10px;
+    position: absolute;
+    left: 20px;
+}
+
+.header h1 {
+    font-size: 24px;
+}
+
+
+.container {
+    display: flex;
+    min-height: 90vh;
+}
+
+.sidebar {
+    background-color: darkcyan;
+    padding: 20px;
+    width: 200px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 10px 15px;
+    margin: 10px 0;
+    text-decoration: none;
+    background-color: lightseagreen;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.sidebar a:hover {
+    background-color: cadetblue;
+}
+
+.content {
+    flex: 1;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-y: auto; /* Added to allow scrolling content */
+}
+
+
+
+/*Login & Register form CSS*/
+
+.login-container {
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    width: 450px;
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+    color: #4a4a4a;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+.login-container input[type="text"]:focus,
+.login-container input[type="password"]:focus {
+    border-color: #333;
+}
+
+.login-container input[type="submit"],
+.login-container .button {
+    width: 200px; /* Explicit width for both buttons */
+    padding: 10px;
+    margin: 10px auto; /* Center the button */
+    background-color: lightseagreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    font-size: 16px; /* Explicit font size */
+    box-sizing: border-box; /* Ensures padding and border are included in width */
+}
+
+.login-container input[type="submit"]:hover,
+.login-container .button:hover {
+    background-color: #555;
+}
+
+.login-container .button.register {
+    background-color: white;
+    color: #333;
+    border: 1px solid #ccc;
+    font-size: 16px; /* Explicit font size */
+    padding: 10px; /* Match padding with login button */
+    width: 200px; /* Match width with login button */
+    margin: 10px auto; /* Center the button */
+    box-sizing: border-box; /* Ensures padding and border are included in width */
+}
+
+.login-container .button.register:hover {
+    background-color: #f4f4f4;
+}
+
+/*.register-container {
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    width: 450px;
+    text-align: center;
+}
+
+.register-container h2 {
+    margin-bottom: 20px;
+    color: #4a4a4a;
+}
+
+.register-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.register-container input[type="text"],
+.register-container input[type="password"],
+.register-container input[type="email"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+.register-container input[type="text"]:focus,
+.register-container input[type="password"]:focus,
+.register-container input[type="email"]:focus {
+    border-color: #333;
+}
+
+.register-container label {
+    display: block;
+    margin: 10px 0 5px;
+    text-align: left;
+    width: calc(100% - 20px);
+}
+
+.register-container .radio-group {
+    display: flex;
+    justify-content: space-between;
+    width: calc(100% - 20px);
+    margin: 10px 0;
+}
+
+.register-container .radio-group label {
+    margin: 0 10px;
+}
+
+.register-container input[type="radio"] {
+    margin: 0 5px 0 0;
+}
+
+.register-container input[type="submit"] {
+    width: 200px;
+    padding: 10px;
+    margin: 20px 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.register-container input[type="submit"]:hover {
+    background-color: #555;
+}*/
+
+
+
+
+/*Dashboard CSS*/
+
+.header .user-info {
+    position: absolute;
+    right: 20px;
+    top: 32px;
+    display: flex;
+    align-items: center;
+}
+
+.header .user-info img {
+    height: 34px;
+    margin-right: 10px;
+}
+
+.sidebar a.active {
+    background-color: white;
+    color: #333;
+    font-weight: bold;
+}
+
+.dashboard-container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.dashboard-container .welcome-image {
+    max-width: 70%;
+    height: auto;
+    margin-bottom: 20px;
+
+}
+
+.dashboard-container .button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.dashboard-container .button:hover {
+    background-color: #218838;
+}
+
+
+/*Manage Profile CSS*/
+
+.profile-container {
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.profile-container h2 {
+    margin-bottom: 20px;
+    color: #4a4a4a;
+}
+
+.profile-info {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-info p {
+    font-size: 16px;
+    margin: 25px 0;
+}
+
+.profile-actions {
+    text-align: center;
+}
+
+.profile-actions .button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.profile-actions .button:hover {
+    background-color: #218838;
+}
+
+.profile-actions .delete-button {
+    background-color: #c9302c;
+}
+
+.profile-actions .delete-button:hover {
+    background-color: red;
+}
+
+/*Edit profile form*/
+
+.edit-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.edit-form label {
+    margin-top: 10px;
+}
+
+.edit-form input[type="text"],
+.edit-form input[type="password"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+.edit-form input[type="text"]:focus,
+.edit-form input[type="password"]:focus {
+    border-color: #333;
+}
+
+.edit-form input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    align-self: center; /* Center the button */
+}
+
+.edit-form input[type="submit"]:hover {
+    background-color: #218838;
+}
+
+.edit-form .back-button {
+    background-color: #007bff;
+    margin-top: 20px;
+    display: inline-block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    align-self: center; /* Center the button */
+}
+
+.edit-form .back-button:hover {
+    background-color: #0056b3;
+}
+
+
+
+/*Delete Account CSS*/
+
+.delete-container {
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.delete-container h2 {
+    margin-bottom: 20px;
+    color: #4a4a4a;
+}
+
+.delete-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.delete-form label {
+    margin-top: 10px;
+}
+
+.delete-form input[type="text"],
+.delete-form input[type="password"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+.delete-form input[type="text"]:focus,
+.delete-form input[type="password"]:focus {
+    border-color: #333;
+}
+
+.delete-form input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #d9534f;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    align-self: center; /* Center the button */
+}
+
+.delete-form input[type="submit"]:hover {
+    background-color: #c9302c;
+}
+
+.delete-form .back-button {
+    background-color: #c9302c;
+    /*    margin-top: 20px;*/
+    display: inline-block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    align-self: center; /* Center the button */
+}
+
+.delete-form .back-button:hover {
+    background-color: #0056b3;
+}
+
+
+/*List Of Booking CSS*/
+
+
+.booking-list-container {
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.booking-list-container h2 {
+    margin-bottom: 20px;
+    color: #4a4a4a;
+}
+
+.booking-list-container label {
+    margin-right: 10px;
+}
+
+.booking-list-container select {
+    margin-bottom: 20px;
+    padding: 8px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.booking-list-container select:focus{
+    border-color: blue;
+}
+
+.booking-list-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.booking-list-table th,
+.booking-list-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.booking-list-table th {
+    background-color: #f4f4f4;
+}
+
+.booking-list-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.booking-list-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.booking-list-container a{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    text-align: center;
+}
+
+.booking-list-container a:hover {
+    background-color: #218838;
+    color: white;
+}
+
+/*New Booking Form CSS*/
+
+.new-booking-form-container {
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    width: 500px;
+    text-align: center;
+}
+
+.new-booking-form-container h2 {
+    margin-bottom: 20px;
+    color: #4a4a4a;
+}
+
+.new-booking-form-container label {
+    display: block;
+    margin: 10px 0 5px;
+    text-align: left;
+    width: 100%;
+}
+
+.new-booking-form-container select,
+.new-booking-form-container input[type="text"],
+.new-booking-form-container input[type="date"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+.new-booking-form-container select:focus,
+.new-booking-form-container input[type="text"]:focus,
+.new-booking-form-container input[type="date"]:focus {
+    border-color: #333;
+}
+
+.new-booking-form-container .button {
+    width: 200px;
+    padding: 10px;
+    margin: 10px auto;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.new-booking-form-container .button:hover {
+    background-color: #555;
+}
+
+
+/*Rooms List CSS*/
+
+.rooms-list-container {
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+.rooms-list-container h2 {
+    margin-bottom: 20px;
+    color: #4a4a4a;
+}
+
+.rooms-list-container select{
+    margin-bottom: 20px;
+    padding: 8px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.rooms-list-container select:focus{
+    border-color: blue;
+}
+
+.rooms-list-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.rooms-list-table th,
+.rooms-list-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.rooms-list-table th {
+    background-color: #f4f4f4;
+}
+
+.rooms-list-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.rooms-list-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.rooms-list-table edit-button,
+.rooms-list-table delete-button {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.edit-button:hover,
+.delete-button:hover {
+    color: #0056b3;
+}
+
+/* Manage Bookings Container CSS */
+.manage-bookings-container {
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+}
+
+/* Bookings Table CSS */
+.bookings-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.bookings-table th,
+.bookings-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.bookings-table th {
+    background-color: #f4f4f4;
+}
+
+.bookings-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.bookings-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Action Cell CSS */
+.actionCell a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+/*Footer CSS*/
+
+.footer {
+    background-color: lightseagreen;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    /*position: fixed;*/
+    width: 100%;
+    bottom: 0;
+    left: 0;
+}
+
+

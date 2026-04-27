@@ -1,0 +1,56 @@
+services:
+  # ─── MySQL Database ──────────────────────────────────────────
+  db:
+    image: mysql:8.0
+    container_name: classroom_db
+    restart: unless-stopped
+    command: --lower_case_table_names=1
+    environment:
+      MYSQL_ROOT_PASSWORD: ""
+      MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+      MYSQL_DATABASE: classroom_reservation
+    volumes:
+      - classroom_db_data:/var/lib/mysql
+      - ./classroom_reservation.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    ports:
+      - "3308:3306"     # host 3308 → container 3306 (avoids clash with local MySQL/XAMPP)
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "--silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  # ─── Tomcat Web Application ───────────────────────────────────
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: classroom_web
+    restart: unless-stopped
+    ports:
+      - "8082:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      - JAVA_OPTS=-Dfile.encoding=UTF-8
+
+  # ─── phpMyAdmin (optional – same role as XAMPP's phpMyAdmin) ──
+  phpmyadmin:
+    image: phpmyadmin:latest
+    container_name: classroom_phpmyadmin
+    restart: unless-stopped
+    environment:
+      PMA_HOST: db
+      PMA_PORT: 3306
+      PMA_USER: root
+      PMA_PASSWORD: ""
+    ports:
+      - "8083:80"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  classroom_db_data:
